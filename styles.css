@@ -1,0 +1,158 @@
+/* 1. Importation d'une police moderne (Google Fonts) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif; /* Une police plus douce pour le voyage */
+    color: #333;
+    scroll-behavior: smooth; /* Permet un défilement fluide quand on clique sur le menu */
+}
+
+/* 2. Personnalisation de la Navbar */
+.navbar {
+    transition: all 0.4s;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.navbar-brand {
+    letter-spacing: 2px;
+    color: #ffc107 !important; /* On met le nom de l'agence en jaune "soleil" */
+}
+
+/* Style pour le texte au centre de l'image (Héros) */
+.carousel-caption {
+    /* On s'assure que le conteneur du texte est bien visible et centré */
+    background: rgba(0, 0, 0, 0.3); /* Ajoute un léger voile sombre derrière le texte */
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.carousel-caption h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7); /* Ombre portée pour la lisibilité */
+    margin-bottom: 1rem;
+}
+
+.carousel-caption p {
+    font-size: 1.2rem;
+    font-weight: 300;
+    margin-bottom: 2rem;
+}
+
+/* Effet sur l'image de fond pour faire ressortir le texte */
+.carousel-item img {
+    filter: brightness(70%); /* Assombrit l'image à 70% */
+}
+
+/* Style des cartes de destination */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Animation fluide */
+    border: none; /* On enlève la bordure par défaut de Bootstrap */
+    overflow: hidden; /* Pour que l'image ne dépasse pas si on l'agrandit */
+}
+
+/* Effet au survol de la souris */
+.card:hover {
+    transform: translateY(-10px); /* La carte monte de 10 pixels */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2); /* On ajoute une ombre plus forte */
+}
+
+/* Style spécifique pour l'image dans la carte */
+.card-img-top {
+    height: 200px; /* On force une hauteur égale pour toutes les images */
+    object-fit: cover; /* L'image remplit l'espace sans se déformer */
+    transition: transform 0.5s ease;
+}
+
+/* Zoom léger sur l'image quand on survole la carte */
+.card:hover .card-img-top {
+    transform: scale(1.1);
+}
+
+/* Style de l'accordéon */
+.accordion-button:not(.collapsed) {
+    background-color: #e7f1ff; /* Couleur de fond quand il est ouvert */
+    color: #0d6efd; /* Couleur du texte quand il est ouvert */
+}
+
+.accordion-button:focus {
+    box-shadow: none; /* On enlève le contour bleu au clic pour un look plus propre */
+    border-color: rgba(0,0,0,0.125);
+}
+
+.accordion-item {
+    margin-bottom: 10px;
+    border-radius: 8px !important; /* On arrondit les angles */
+    border: 1px solid #ddd;
+}
+
+/* Personnalisation du formulaire */
+#contact .form-control, #contact .form-select {
+    border: 1px solid #ced4da;
+    padding: 12px; /* On donne de l'air à l'intérieur des champs */
+    transition: all 0.3s ease;
+}
+
+/* Effet quand on clique dans un champ (Focus) */
+#contact .form-control:focus, #contact .form-select:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 8px rgba(13, 110, 253, 0.25);
+    background-color: #fcfcfc;
+}
+
+/* Style du bouton d'envoi */
+#contact .btn-primary {
+    padding: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+
+/* Style du Footer */
+footer {
+    border-top: 4px solid #0d6efd; /* Petite barre de rappel de couleur en haut du footer */
+}
+
+footer p {
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+/* Animation des boutons de réseaux sociaux */
+footer .btn-outline-light {
+    border-radius: 50px; /* On arrondit les boutons pour un look plus moderne */
+    padding: 5px 15px;
+    transition: all 0.3s ease;
+}
+
+footer .btn-outline-light:hover {
+    background-color: #0d6efd; /* Le bouton devient bleu au survol */
+    border-color: #0d6efd;
+    transform: scale(1.1);
+}
+
+/* Style des icônes sociales */
+footer a i {
+    transition: transform 0.3s ease, color 0.3s ease;
+    display: inline-block;
+}
+
+footer a:hover i {
+    transform: translateY(-5px); /* Petit saut vers le haut */
+}
+
+/* Couleurs au survol spécifiques */
+footer a:hover .bi-facebook { color: #1877F2; }
+footer a:hover .bi-instagram { color: #E4405F; }
+footer a:hover .bi-twitter-x { color: #1DA1F2; }
+footer a:hover .bi-youtube { color: #FF0000; }
+
+/* Couleur spécifique pour le texte des droits d'auteur */
+footer p {
+    color: #ffc107; /* Ici j'ai mis le jaune "soleil", mais tu peux choisir une autre couleur */
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+}

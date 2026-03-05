@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agence de Voyage - Horizon</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"> 
+</head>
+<body>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+<!--Navbar-->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center fw-bold" href="#">
+            <img src="https://cdn-icons-png.flaticon.com/512/201/201623.png" alt="Logo" width="40" height="40" class="d-inline-block align-text-top me-2">
+            HORIZON VOYAGE
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Accueil</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#destinations">Destinations</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#circuits">Circuit</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<!--Section Hero-->
+<div id="headerCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#headerCarousel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#headerCarousel" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#headerCarousel" data-bs-slide-to="2"></button>
+    </div>
+
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=1600&q=80" class="d-block w-100 vh-100" style="object-fit: cover;" alt="Maldives">
+            <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-4 rounded">
+                <h2 class="display-4 fw-bold">Les Maldives</h2>
+                <p class="lead">Un paradis sur terre entre ciel et mer.</p>
+                <a href="#destinations" class="btn btn-warning">Découvrir l'offre</a>
+            </div>
+        </div>
+
+        <div class="carousel-item">
+            <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1600&q=80" class="d-block w-100 vh-100" style="object-fit: cover;" alt="Safari">
+            <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-4 rounded">
+                <h2 class="display-4 fw-bold">Safari en Afrique</h2>
+                <p class="lead">Rencontrez la vie sauvage dans son habitat naturel.</p>
+                <a href="#circuits" class="btn btn-warning">Voir le circuit</a>
+            </div>
+        </div>
+
+        <div class="carousel-item">
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1600&q=80" class="d-block w-100 vh-100" style="object-fit: cover;" alt="Paris">
+            <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-4 rounded">
+                <h2 class="display-4 fw-bold">Escapade à Paris</h2>
+                <p class="lead">La ville lumière vous attend pour un séjour romantique.</p>
+                <a href="#destinations" class="btn btn-warning">Réserver maintenant</a>
+            </div>
+        </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#headerCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#headerCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+<!--Section Destination-->
+<section id="destinations" class="py-5 bg-light">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Destinations de Rêve</h2>
+            <p class="text-muted">Trouvez votre prochaine aventure parmi nos meilleures sélections</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=600&q=60" class="card-img-top" alt="Montagnes">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Évasion Nature</h5>
+                        <p class="card-text text-muted">Explorez les parcs nationaux et respirez l'air pur des sommets.</p>
+                        <hr>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="badge bg-success">Dès 750€</span>
+                            <a href="#" class="btn btn-dark btn-sm">Voir plus</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?auto=format&fit=crop&w=600&q=60" class="card-img-top" alt="Plage">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Sable & Soleil</h5>
+                        <p class="card-text text-muted">Détendez-vous sur les plages les plus prisées des tropiques.</p>
+                        <hr>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="badge bg-success">Dès 990€</span>
+                            <a href="#" class="btn btn-dark btn-sm">Voir plus</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=600&q=60" class="card-img-top" alt="Ville">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">City Break</h5>
+                        <p class="card-text text-muted">Plongez dans l'effervescence des plus grandes métropoles mondiales.</p>
+                        <hr>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="badge bg-success">Dès 450€</span>
+                            <a href="#" class="btn btn-dark btn-sm">Voir plus</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!--Section Voyages-->
+<section id="circuits" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 fw-bold">Nos Voyages Organisés</h2>
+        
+        <div class="accordion shadow" id="accordionVoyages">
+            
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingOne">
+                    <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                        Le Grand Tour d'Europe
+                    </button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionVoyages">
+                    <div class="accordion-body">
+                        <p>Traversez 5 pays en 15 jours. Un itinéraire riche en culture, allant des musées de Paris aux canaux de Venise.</p>
+                        <a href="#" class="btn btn-sm btn-outline-primary">Voir les détails</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwo">
+                    <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                        Aventure Nature au Canada
+                    </button>
+                </h2>
+                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionVoyages">
+                    <div class="accordion-body">
+                        <p>Découvrez les parcs nationaux des Rocheuses. Idéal pour les amateurs de grands espaces et de randonnée.</p>
+                        <a href="#" class="btn btn-sm btn-outline-primary">Voir les détails</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingThree">
+                    <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+                        Trésors d'Asie : Japon & Corée
+                    </button>
+                </h2>
+                <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionVoyages">
+                    <div class="accordion-body">
+                        <p>Un mélange fascinant de modernité technologique et de traditions millénaires.</p>
+                        <a href="#" class="btn btn-sm btn-outline-primary">Voir les détails</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!--Section Contact-->
+<section id="contact" class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-5 fw-bold">Contactez-nous</h2>
+        <div class="row justify-content-center">
+            <div class="col-md-7">
+                <form class="p-4 shadow bg-white rounded">
+                    
+                    <div class="mb-3">
+                        <label for="nom" class="form-label fw-semibold">Nom complet</label>
+                        <input type="text" class="form-control" id="nom" placeholder="Votre nom et prénom">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="email" class="form-label fw-semibold">Adresse électronique</label>
+                        <input type="email" class="form-control" id="email" placeholder="nom@exemple.com">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="destination" class="form-label fw-semibold">Destination d'intérêt</label>
+                        <select class="form-select" id="destination">
+                            <option selected disabled>Choisissez votre destination...</option>
+                            <option value="nature">Évasion Nature</option>
+                            <option value="soleil">Sable & Soleil</option>
+                            <option value="ville">City Break</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="message" class="form-label fw-semibold">Votre message</label>
+                        <textarea class="form-control" id="message" rows="4" placeholder="Dites-nous en plus sur votre projet de voyage..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100 py-2 fw-bold">Envoyer ma demande</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+<!--Footer-->
+<footer class="bg-dark text-white py-4 mt-5">
+    <div class="container text-center">
+        <div class="row align-items-center">
+            
+            <div class="col-md-6 text-md-start">
+                <p class="mb-0">&copy; 2026 - Boe Ekra Pacome Kouame - Horizon Voyage. Tous droits réservés.</p>
+            </div>
+
+<div class="col-md-6 text-md-end mt-3 mt-md-0">
+    <a href="#" class="text-white me-3 fs-4"><i class="bi bi-facebook"></i></a>
+    <a href="#" class="text-white me-3 fs-4"><i class="bi bi-instagram"></i></a>
+    <a href="#" class="text-white me-3 fs-4"><i class="bi bi-twitter-x"></i></a>
+    <a href="#" class="text-white fs-4"><i class="bi bi-youtube"></i></a>
+</div>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
